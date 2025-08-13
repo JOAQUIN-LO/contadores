@@ -1,0 +1,6 @@
+1) Realizar una solución programable la cual, según que pulsador se presione, funcionara de diversas formas:
+PULSADOR 1: Contador BCD (salida 0000 - 1001)
+PULSADOR 2: Contador Anillo
+PULSADOR 3: Contador Johnson
+PULSADOR 4: Contador BCD 7 segmentos.
+Además contará con 8 leds y los 4 pulsadores dicho. Realizar una librería que contenga una función para cada contador.
